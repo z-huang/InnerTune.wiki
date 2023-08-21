@@ -19,6 +19,11 @@ If you really care about your privacy, use the foss version. If you want full fe
         <td>❌</td>
     </tr>
     <tr>
+        <th>Lyrics translator</th>
+        <td>✅</td>
+        <td>❌</td>
+    </tr>
+    <tr>
         <th>Analytics</th>
         <td>✅</td>
         <td>❌</td>
